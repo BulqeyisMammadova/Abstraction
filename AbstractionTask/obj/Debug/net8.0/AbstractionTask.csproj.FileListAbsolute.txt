@@ -1,0 +1,14 @@
+C:\Users\Balqeyis\Desktop\AbstractionTask\AbstractionTask\obj\Debug\net8.0\AbstractionTask.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Balqeyis\Desktop\AbstractionTask\AbstractionTask\obj\Debug\net8.0\AbstractionTask.AssemblyInfoInputs.cache
+C:\Users\Balqeyis\Desktop\AbstractionTask\AbstractionTask\obj\Debug\net8.0\AbstractionTask.AssemblyInfo.cs
+C:\Users\Balqeyis\Desktop\AbstractionTask\AbstractionTask\obj\Debug\net8.0\AbstractionTask.csproj.CoreCompileInputs.cache
+C:\Users\Balqeyis\Desktop\AbstractionTask\AbstractionTask\bin\Debug\net8.0\AbstractionTask.exe
+C:\Users\Balqeyis\Desktop\AbstractionTask\AbstractionTask\bin\Debug\net8.0\AbstractionTask.deps.json
+C:\Users\Balqeyis\Desktop\AbstractionTask\AbstractionTask\bin\Debug\net8.0\AbstractionTask.runtimeconfig.json
+C:\Users\Balqeyis\Desktop\AbstractionTask\AbstractionTask\bin\Debug\net8.0\AbstractionTask.dll
+C:\Users\Balqeyis\Desktop\AbstractionTask\AbstractionTask\bin\Debug\net8.0\AbstractionTask.pdb
+C:\Users\Balqeyis\Desktop\AbstractionTask\AbstractionTask\obj\Debug\net8.0\AbstractionTask.dll
+C:\Users\Balqeyis\Desktop\AbstractionTask\AbstractionTask\obj\Debug\net8.0\refint\AbstractionTask.dll
+C:\Users\Balqeyis\Desktop\AbstractionTask\AbstractionTask\obj\Debug\net8.0\AbstractionTask.pdb
+C:\Users\Balqeyis\Desktop\AbstractionTask\AbstractionTask\obj\Debug\net8.0\AbstractionTask.genruntimeconfig.cache
+C:\Users\Balqeyis\Desktop\AbstractionTask\AbstractionTask\obj\Debug\net8.0\ref\AbstractionTask.dll
